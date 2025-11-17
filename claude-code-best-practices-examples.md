@@ -35,7 +35,6 @@ Node.js REST API for online store. Uses Express, PostgreSQL, Redis for caching.
 5. Write integration test in `__tests__/integration/`
 
 ## File Structure
-```
 src/
   routes/        # Express route definitions
   controllers/   # HTTP request handlers
@@ -43,7 +42,7 @@ src/
   repositories/  # Database access
   middleware/    # Express middleware
   utils/         # Helper functions
-```
+
 
 ## Do NOT
 - Mix business logic in controllers
@@ -187,7 +186,7 @@ CLAUDE RESPONSE:
 ```bash
 npm install jsonwebtoken express-jwt
 ```
-
+```
 ## Step 2: Create Auth Middleware
 File: `src/middleware/auth.js`
 - Verify JWT token from Authorization header
@@ -218,7 +217,6 @@ File: `__tests__/auth.test.js`
 - Test protected route access
 - Test expired token handling
 ```
-
 #### Step 3: Code in Slices
 ```
 USER PROMPT:
@@ -992,7 +990,3 @@ claude
 - Update context files
 - Improve for next time
 ```
-
----
-
-**Remember:** Claude Code is a powerful accelerator when used systematically. Treat it like a smart junior developer who needs clear direction, consistent patterns, and thorough review. The framework works, but success depends on your discipline in applying it.
